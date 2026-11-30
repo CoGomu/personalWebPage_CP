@@ -9,7 +9,7 @@ export default {
           DEFAULT: '#ebf2fa',
           // dark: '#1a1a1a',
           // dark: '#212121',
-          dark: '#525252',
+          dark: '#3b3b3b',
         },
         surface: {
           DEFAULT: '#ebf2fa',

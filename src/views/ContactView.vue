@@ -3,7 +3,7 @@
     <!-- Main Content -->
     <main class="flex-col">
 
-    <section class="flex items-center justify-center bg-surface dark:bg-surface-dark border-b border-border dark:border-border-dark">
+    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark border-b border-border dark:border-border-dark">
       <div class="max-w-6xl mx-auto px-6 py-20">
         <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
           <!-- Text Content (Left) -->
@@ -29,10 +29,10 @@
     </section>
 
       <!-- 2. Contact Details Section -->
-      <section class="flex items-start justify-center bg-surface dark:bg-surface-dark">
+      <section class="flex items-start justify-center bg-surface dark:bg-bg-dark">
       <div class="max-w-2xl mx-auto px-6 py-12 text-center">
         <h2 class="text-2xl font-bold text-primary dark:text-primary-dark mb-10">Kontakt Informationen:</h2>
-        <div class="bg-white dark:bg-bg-dark p-5 rounded-xl shadow-card dark:shadow-card-dark text-left">
+        <div class="bg-white dark:bg-surface-dark p-5 rounded-xl shadow-card dark:shadow-card-dark text-left">
           <h3 class="text-xl font-bold text-primary dark:text-primary-dark mb-4">Mag. Christian Peinbauer</h3>
           <div class="space-y-3 text-secondary dark:text-secondary-dark">
             <p>

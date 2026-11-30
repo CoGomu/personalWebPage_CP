@@ -1,7 +1,7 @@
 <template>
   <div class="flex flex-col min-h-screen">
     <!-- 1. Introduction Section -->
-    <section class="flex items-center justify-center bg-surface dark:bg-surface-dark border-b border-border dark:border-border-dark">
+    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark border-b border-border dark:border-border-dark">
       <div class="max-w-6xl mx-auto px-6 py-20">
         <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
           <!-- Text Content (Left) -->
@@ -29,12 +29,12 @@
       </div>
     </section>
 
-    <!-- 2. Professional Background Section -->
-    <section class="flex items-center justify-center bg-surface dark:bg-surface-dark border-b border-border dark:border-border-dark">
+    <!-- 2. Vita -->
+    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark border-b border-border dark:border-border-dark">
       <div class="max-w-4xl mx-auto px-6 py-20">
         <h2 class="text-3xl font-bold text-primary dark:text-primary-dark mb-8 text-center">KURZVITA</h2>
         <div class="space-y-6">
-          <div class="bg-white dark:bg-bg-dark p-6 rounded-xl shadow-card dark:shadow-card-dark">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark">
             <p class="text-accent text-sm font-semibold mb-2">2012-2026</p>
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Direktor der OÖG Gesundheits- und Krankenpflegeschulen Freistadt, Rohrbach und Schärding.</h3>
             <ul class="list-disc list-outside pl-10">
@@ -44,7 +44,7 @@
               <li>Erstellen und Kontrolle des Budgets und der Stellenpläne der einzelnen Schulen im Verbund</li>
             </ul>
           </div>
-          <div class="bg-white dark:bg-bg-dark p-6 rounded-xl shadow-card dark:shadow-card-dark">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark">
             <p class="text-accent text-sm font-semibold mb-2">2003 - 2012</p>
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Ausbildungskoordinator der Akademie für Fach-, Weiter- und Sonderausbildungen am Krankenhaus der Barmherzigen Schwestern Linz</h3>
             <ul class="list-disc list-outside pl-10">
@@ -53,7 +53,7 @@
               <li>Lehr- und Vortragstätigkeit im Bereich Pflege, Management und Fehlermanagement</li>
             </ul>
           </div>
-          <div class="bg-white dark:bg-bg-dark p-6 rounded-xl shadow-card dark:shadow-card-dark">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark">
             <p class="text-accent text-sm font-semibold mb-2">1994 - 2002</p>
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Stationsleitung und stellvertretende Stationsleitung and der operativen Intensivstation Bamherzige Schwestern Linz</h3>
             <ul class="list-disc list-outside pl-10">
@@ -109,18 +109,18 @@
     </section>
 
     <!-- 4. Publications Section -->
-    <section class="flex items-center justify-center bg-surface dark:bg-surface-dark">
+    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark">
       <div class="max-w-4xl mx-auto px-6 py-20">
         <h2 class="text-3xl font-bold text-primary dark:text-primary-dark mb-8 text-center">Publikationen</h2>
         <div class="space-y-6">
-          <div class="border-l-4 border-accent pl-6 py-2">
+          <div class="border-l-4 border-accent rounded-r-xl  bg-white dark:bg-surface-dark px-6 py-2">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-1">Standards der Intensivpflege</h3>
             <p class="text-accent text-sm mb-2">Springer Verlag,  1998</p>
             <p class="text-secondary dark:text-secondary-dark">
               <a href="https://link.springer.com/book/10.1007/978-3-7091-6459-4">https://link.springer.com/book/10.1007/978-3-7091-6459-4</a>
             </p>
           </div>
-          <div class="border-l-4 border-accent pl-6 py-2">
+          <div class="border-l-4 border-accent rounded-r-xl  bg-white dark:bg-surface-dark px-6 py-2">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-1">Schulung und Coaching in der Gesundheits- und Krankenpflege</h3>
             <p class="text-accent text-sm mb-2">Springer Verlag, 2003</p>
             <p class="text-secondary dark:text-secondary-dark">

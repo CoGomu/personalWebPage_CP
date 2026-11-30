@@ -1,7 +1,7 @@
 <template>
   <div class="flex flex-col min-h-screen">
     <!-- 1. Headline Section -->
-    <section class="flex items-center justify-center bg-surface dark:bg-surface-dark border-b border-border dark:border-border-dark">
+    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark border-b border-border dark:border-border-dark">
       <div class="max-w-6xl mx-auto px-6 py-20 flex flex-col md:flex-row items-center gap-8">
         <div id="top" class="flex-1">
           <h1 class="text-4xl md:text-5xl font-bold text-primary dark:text-primary-dark mb-4">
@@ -38,10 +38,10 @@
     </section>
 
     <!-- 2. Services List Section -->
-    <section class="flex items-center justify-center bg-surface dark:bg-surface-dark border-b border-border dark:border-border-dark">
+    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark border-b border-border dark:border-border-dark">
       <div class="text-lg max-w-6xl mx-auto px-6 py-20 text-center">
         <div class="grid md:grid-cols-2 gap-8">
-          <div class="bg-white dark:bg-bg-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Führungskräfte-Coaching</h3>
             <p class="text-secondary dark:text-secondary-dark">
               Unterstützung bei:
@@ -56,7 +56,7 @@
               <li>Resilienz und gesunder Selbstführung</li>
             </ul>
           </div>
-          <div class="bg-white dark:bg-bg-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Leadership & Organisationsentwicklung</h3>
             <p class="text-secondary dark:text-secondary-dark">
               Gemeinsam gestalten wir:
@@ -80,50 +80,50 @@
         <h2 class="text-3xl font-bold text-center text-primary dark:text-primary-dark mb-8">Ablauf des Coachings</h2>
         <div class="text-lg space-y-2">
           <!-- Step 1 -->
-          <div class="relative flex items-start gap-6 p-1 rounded-lg bg-surface dark:bg-surface-dark hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors duration-200">
+          <div class="relative flex items-start gap-6 p-1 rounded-lg bg-surface dark:bg-bg-dark ">
             <div class="flex-1 pt-1">
               <h3 class="text-xl font-semibold text-primary dark:text-primary-dark">1. Standortbestimmung</h3>
-              <p class="text-lg text-secondary dark:text-secondary-dark mt-1 leading-relaxed">
+              <p class="text-lg px-6 text-secondary dark:text-secondary-dark mt-1 leading-relaxed">
                 Wo stehen Sie aktuell? Welche Herausforderungen beschäftigen Sie?
               </p>
             </div>
           </div>
 
           <!-- Step 2 -->
-          <div class="relative flex items-start gap-6 p-1 rounded-lg bg-surface dark:bg-surface-dark hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors duration-200">
+          <div class="relative flex items-start gap-6 p-1 rounded-lg bg-surface dark:bg-bg-dark ">
             <div class="flex-1 pt-1">
               <h3 class="text-xl font-semibold text-primary dark:text-primary-dark">2. Zielklärung</h3>
-              <p class="text-lg text-secondary dark:text-secondary-dark mt-1 leading-relaxed">
+              <p class="text-lg px-6 text-secondary dark:text-secondary-dark mt-1 leading-relaxed">
                 Worum soll es konkret gehen? Welche Ergebnisse möchten Sie erreichen?
               </p>
             </div>
           </div>
 
           <!-- Step 3 -->
-          <div class="relative flex items-start gap-6 p-1 rounded-lg bg-surface dark:bg-surface-dark hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors duration-200">
+          <div class="relative flex items-start gap-6 p-1 rounded-lg bg-surface dark:bg-bg-dark ">
             <div class="flex-1 pt-1">
               <h3 class="text-xl font-semibold text-primary dark:text-primary-dark">3. Reflexion & Entwicklung</h3>
-              <p class="text-lg text-secondary dark:text-secondary-dark mt-1 leading-relaxed">
+              <p class="text-lg px-6 text-secondary dark:text-secondary-dark mt-1 leading-relaxed">
                 Gemeinsame Analyse, Perspektivenwechsel und Entwicklung neuer Handlungsmöglichkeiten.
               </p>
             </div>
           </div>
 
           <!-- Step 4 -->
-          <div class="relative flex items-start gap-6 p-1 rounded-lg bg-surface dark:bg-surface-dark hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors duration-200">
+          <div class="relative flex items-start gap-6 p-1 rounded-lg bg-surface dark:bg-bg-dark ">
             <div class="flex-1 pt-1">
               <h3 class="text-xl font-semibold text-primary dark:text-primary-dark">4. Umsetzung</h3>
-              <p class="text-lg text-secondary dark:text-secondary-dark mt-1 leading-relaxed">
+              <p class="text-lg px-6 text-secondary dark:text-secondary-dark mt-1 leading-relaxed">
                 Transfer in die Praxis und konkrete Begleitung im Führungsalltag.
               </p>
             </div>
           </div>
 
           <!-- Step 5 -->
-          <div class="relative flex items-start gap-6 p-1 rounded-lg bg-surface dark:bg-surface-dark hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors duration-200">
+          <div class="relative flex items-start gap-6 p-1 rounded-lg bg-surface dark:bg-bg-dark ">
             <div class="flex-1 pt-1">
               <h3 class="text-xl font-semibold text-primary dark:text-primary-dark">5. Nachhaltige Verankerung</h3>
-              <p class="text-lg text-secondary dark:text-secondary-dark mt-1 leading-relaxed">
+              <p class="text-lg px-6 text-secondary dark:text-secondary-dark mt-1 leading-relaxed">
                 Sicherung der Entwicklung und Vorbereitung zukünftiger Herausforderungen.
               </p>
             </div>
