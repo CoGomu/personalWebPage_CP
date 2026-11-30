@@ -23,22 +23,6 @@
         <p class="ml-5 text-secondary dark:text-secondary-dark">
           Coaching und persönliche Beratung
         </p>
-        <!-- <h2 class="text-2xl pt-5 font-bold text-primary dark:text-primary-dark">Berufliche Angaben</h2>
-        <p class="ml-5 text-secondary dark:text-secondary-dark">
-          ???
-        </p>
-        <h2 class="text-2xl pt-5 font-bold text-primary dark:text-primary-dark">Unternehmensangeben</h2>
-        <p class="ml-5 text-secondary dark:text-secondary-dark">
-          ???
-        </p>
-        <h2 class="text-2xl pt-5 font-bold text-primary dark:text-primary-dark">Aufsichtsbehörde</h2>
-        <p class="ml-5 text-secondary dark:text-secondary-dark">
-          ???
-        </p>
-        <h2 class="text-2xl pt-5 font-bold text-primary dark:text-primary-dark">Mitgliedschaften</h2>
-        <p class="ml-5 text-secondary dark:text-secondary-dark">
-          ???
-        </p> -->
         <h1 class="text-4xl md:text-5xl my-5 font-bold text-primary dark:text-primary-dark mb-6">Datenschutz</h1>
         <h2 class="text-2xl pt-5 font-bold text-primary dark:text-primary-dark">Hosting</h2>
         <p class="ml-5 text-secondary dark:text-secondary-dark">
@@ -51,10 +35,8 @@
         <p class="ml-5 text-secondary dark:text-secondary-dark">
           Diese Website verwendet keine Analyse- oder Trackingdienste und setzt keine eigenen Tracking-Cookies ein.
         </p>
-
       </div>
     </section>
-
   </div>
 </template>
 

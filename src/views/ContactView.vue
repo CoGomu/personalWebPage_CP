@@ -52,11 +52,6 @@
       </div>
       </section>
     </main>
-
-    <!-- Footer -->
-    <!-- <footer class="mt-auto text-center py-6 text-secondary dark:text-secondary-dark text-sm bg-surface dark:bg-surface-dark">
-      <p>&copy; {{ currentYear }} Christian Peinbauer. Alle Rechte vorbehalten.</p>
-    </footer> -->
   </div>
 </template>
 

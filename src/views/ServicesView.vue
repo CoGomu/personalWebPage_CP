@@ -40,7 +40,6 @@
     <!-- 2. Services List Section -->
     <section class="flex items-center justify-center bg-surface dark:bg-surface-dark border-b border-border dark:border-border-dark">
       <div class="text-lg max-w-6xl mx-auto px-6 py-20 text-center">
-        <!-- <h2 class="text-3xl font-bold text-primary dark:text-primary-dark mb-8">Was ich ihnen anbiete:</h2> -->
         <div class="grid md:grid-cols-2 gap-8">
           <div class="bg-white dark:bg-bg-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Führungskräfte-Coaching</h3>
@@ -132,11 +131,6 @@
         </div>
       </div>
     </section>
-
-    <!-- Footer -->
-<!--     <footer class="text-center py-6 text-secondary dark:text-secondary-dark text-sm">
-      <p>&copy; {{ currentYear }} Christian Peinbauer. Alle Rechte vorbehalten.</p>
-    </footer> -->
   </div>
 </template>
 

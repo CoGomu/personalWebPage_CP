@@ -20,8 +20,6 @@
               Potenziale zu erkennen und Menschen erfolgreich durch Veränderung zu begleiten.
             </p>
           </div>
-          <!-- Image Placeholder (Right) -->
-
           <div class="flex justify-center md:justify-end col-span-2">
             <div class=" w-80 h-96 bg-border dark:border-border-dark rounded-xl overflow-hidden">
               <img src="/images/About.jpg" alt="Hero portrait" class="w-full h-full scale-[1] object-cover [object-position:50%_75%]" />
@@ -132,11 +130,6 @@
         </div>
       </div>
     </section>
-
-    <!-- Footer -->
-    <!-- <footer class="text-center py-6 text-secondary dark:text-secondary-dark text-sm">
-      <p>&copy; {{ currentYear }} Christian Peinbauer. Alle Rechte vorbehalten.</p>
-    </footer> -->
   </div>
 </template>
 
