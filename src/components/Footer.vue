@@ -1,10 +1,10 @@
 <template>
   <footer class="bg-surface dark:bg-surface-dark border-t border-border dark:border-border-dark transition-colors duration-300">
-    <div class="max-w-6xl mx-auto px-6 py-8">
+    <div class="max-w-2xl mx-auto px-6 py-4">
       <div class="flex flex-col md:flex-row items-center justify-between gap-4">
         <!-- Left: Copyright -->
         <div class="text-sm text-secondary dark:text-secondary-dark">
-          <p>&copy; {{ currentYear }} Mag. Christian Peinbauer. Alle Rechte vorbehalten.</p>
+          <p>&copy; {{ currentYear }} Christian Peinbauer. Alle Rechte vorbehalten.</p>
         </div>
 
         <!-- Center: Impressum Link -->
@@ -18,7 +18,7 @@
         </div>
 
         <!-- Right: Empty for balance -->
-        <div class="w-32"></div>
+        <!-- <div class="w-32"></div> -->
       </div>
     </div>
   </footer>
