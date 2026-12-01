@@ -1,7 +1,7 @@
 <template>
   <footer class="bg-surface dark:bg-surface-dark border-t border-border dark:border-border-dark transition-colors duration-300">
-    <div class="max-w-2xl mx-auto px-6 py-4">
-      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+    <div class="max-w-2xl mx-auto px-6 py-2">
+      <div class="flex flex-col text-center md:flex-row items-center justify-between gap-0 md:gap-4">
         <!-- Left: Copyright -->
         <div class="text-sm text-secondary dark:text-secondary-dark">
           <p>&copy; {{ currentYear }} Christian Peinbauer. Alle Rechte vorbehalten.</p>

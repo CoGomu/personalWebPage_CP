@@ -110,7 +110,7 @@
 
     <!-- 4. Publications Section -->
     <section class="flex items-center justify-center bg-surface dark:bg-bg-dark">
-      <div class="max-w-4xl mx-auto px-6 py-20">
+      <div class="max-w-4xl mx-auto py-20">
         <h2 class="text-3xl font-bold text-primary dark:text-primary-dark mb-8 text-center">Publikationen</h2>
         <div class="space-y-6">
           <div class="border-l-4 border-accent rounded-r-xl  bg-white dark:bg-surface-dark px-6 py-2">
