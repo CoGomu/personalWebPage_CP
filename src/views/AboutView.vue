@@ -35,7 +35,7 @@
         <h2 class="text-3xl font-bold text-primary dark:text-primary-dark mb-8 text-center">KURZVITA</h2>
         <div class="space-y-6">
           <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark">
-            <p class="text-accent text-sm font-semibold mb-2">2012-2026</p>
+            <p class="text-accent dark:text-accent-dark text-sm font-semibold mb-2">2012-2026</p>
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Direktor der OÖG Gesundheits- und Krankenpflegeschulen Freistadt, Rohrbach und Schärding.</h3>
             <ul class="list-disc list-outside pl-10">
               <li>Gesamtverantwortung für die strategische, organisatorische und personelle Führung von 3 Gesundheits- und Krankenpflegeschulen </li>
@@ -45,7 +45,7 @@
             </ul>
           </div>
           <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark">
-            <p class="text-accent text-sm font-semibold mb-2">2003 - 2012</p>
+            <p class="text-accent dark:text-accent-dark text-sm font-semibold mb-2">2003 - 2012</p>
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Ausbildungskoordinator der Akademie für Fach-, Weiter- und Sonderausbildungen am Krankenhaus der Barmherzigen Schwestern Linz</h3>
             <ul class="list-disc list-outside pl-10">
               <li>Planung, Organisation und Koordination von Fach- und Sonderausbildungen</li>
@@ -54,7 +54,7 @@
             </ul>
           </div>
           <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark">
-            <p class="text-accent text-sm font-semibold mb-2">1994 - 2002</p>
+            <p class="text-accent dark:text-accent-dark text-sm font-semibold mb-2">1994 - 2002</p>
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Stationsleitung und stellvertretende Stationsleitung an der operativen Intensivstation Bamherzige Schwestern Linz</h3>
             <ul class="list-disc list-outside pl-10">
               <li>Fachliche und organisatorische Leitung einer operativen Intensivstation</li>
@@ -74,35 +74,35 @@
           <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Magister Pflegewissenschaft</h3>
             <p class="text-secondary dark:text-secondary-dark">Schwerpunkt Pädagogik</p>
-            <p class="text-accent text-sm mb-2">UMIT</p>
+            <p class="text-accent dark:text-accent-dark  text-sm mb-2">UMIT</p>
           </div>
           <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Universitätslehrgang für leitendes Pflegepersonal</h3>
-            <p class="text-accent text-sm mb-2">JKU</p>
+            <p class="text-accent dark:text-accent-dark text-sm mb-2">JKU</p>
           </div>
           <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Universitätslehrgang für lehrendes Pflegepersonal</h3>
-            <p class="text-accent text-sm mb-2">JKU</p>
+            <p class="text-accent dark:text-accent-dark text-sm mb-2">JKU</p>
           </div>
           <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Bereichsleitungsausbildung - Homacon</h3>
-            <p class="text-accent text-sm mb-2">KH Bamherzige Schwestern Linz</p>
+            <p class="text-accent dark:text-accent-dark text-sm mb-2">KH Bamherzige Schwestern Linz</p>
           </div>
           <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Sonderausbildung für leitendes Pflegepersonal</h3>
-            <p class="text-accent text-sm mb-2">Landesfrauen- und Kinderklinik Linz</p>
+            <p class="text-accent dark:text-accent-dark text-sm mb-2">Landesfrauen- und Kinderklinik Linz</p>
           </div>
           <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Sonderausbildung für Anästesie und Intensivpflege</h3>
-            <p class="text-accent text-sm mb-2">AKH Linz</p>
+            <p class="text-accent dark:text-accent-dark text-sm mb-2">AKH Linz</p>
           </div>
           <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Trainer für gewaltfreie Kommunikation - Marshall B. Rosenberg</h3>
-            <p class="text-accent text-sm mb-2">Christian-Rüther Wien</p>
+            <p class="text-accent dark:text-accent-dark text-sm mb-2">Christian-Rüther Wien</p>
           </div>
           <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Lehrwart für Speedskating</h3>
-            <p class="text-accent text-sm mb-2">Bundessportakademie Linz</p>
+            <p class="text-accent dark:text-accent-dark text-sm mb-2">Bundessportakademie Linz</p>
           </div>
         </div>
       </div>
@@ -113,16 +113,16 @@
       <div class="max-w-4xl mx-auto py-20">
         <h2 class="text-3xl font-bold text-primary dark:text-primary-dark mb-8 text-center">Publikationen</h2>
         <div class="space-y-6">
-          <div class="border-l-4 border-accent rounded-r-xl  bg-white dark:bg-surface-dark px-6 py-2">
+          <div class="border-l-4 border-accent dark:border-accent-dark dark:text-accent-dark rounded-r-xl  bg-white dark:bg-surface-dark px-6 py-2">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-1">Standards der Intensivpflege</h3>
-            <p class="text-accent text-sm mb-2">Springer Verlag,  1998</p>
+            <p class="text-accent dark:text-accent-dark text-sm mb-2">Springer Verlag,  1998</p>
             <p class="text-secondary dark:text-secondary-dark">
               <a href="https://link.springer.com/book/10.1007/978-3-7091-6459-4">https://link.springer.com/book/10.1007/978-3-7091-6459-4</a>
             </p>
           </div>
-          <div class="border-l-4 border-accent rounded-r-xl  bg-white dark:bg-surface-dark px-6 py-2">
+          <div class="border-l-4 border-accent dark:border-accent-dark dark:text-accent-dark rounded-r-xl  bg-white dark:bg-surface-dark px-6 py-2">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-1">Schulung und Coaching in der Gesundheits- und Krankenpflege</h3>
-            <p class="text-accent text-sm mb-2">Springer Verlag, 2003</p>
+            <p class="text-accent dark:text-accent-dark text-sm mb-2">Springer Verlag, 2003</p>
             <p class="text-secondary dark:text-secondary-dark">
               <a href="https://link.springer.com/book/10.1007/978-3-7091-6031-2">https://link.springer.com/book/10.1007/978-3-7091-6031-2</a>
             </p>

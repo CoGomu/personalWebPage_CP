@@ -1,5 +1,5 @@
 <template>
-  <div class="flex flex-col min-h-screen">
+  <div class="flex min-h-full flex-col">
     <!-- 1. Header Section -->
     <section class="flex text-left bg-surface dark:bg-surface-dark">
       <div class="max-w-6xl mx-auto px-6 py-20">
@@ -23,7 +23,7 @@
         <p class="ml-5 text-secondary dark:text-secondary-dark">
           Coaching und persönliche Beratung
         </p>
-        <h1 class="text-4xl md:text-5xl my-5 font-bold text-primary dark:text-primary-dark mb-6">Datenschutz</h1>
+        <h1 class="text-4xl md:text-5xl mt-10 font-bold text-primary dark:text-primary-dark">Datenschutz</h1>
         <h2 class="text-2xl pt-5 font-bold text-primary dark:text-primary-dark">Hosting</h2>
         <p class="ml-5 text-secondary dark:text-secondary-dark">
           Diese Website wird über GitHub Pages (GitHub, Inc.) gehostet.

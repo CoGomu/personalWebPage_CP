@@ -4,29 +4,29 @@
       <div class="flex items-center gap-8">
         <router-link
           to="/"
-          class="text-sm font-medium transition-colors duration-200 relative after:absolute after:bottom-[-13px] after:left-0 after:h-[2px] after:bg-accent after:transition-all after:duration-200 after:content-[''] hover:text-accent"
-          :class="$route.path === '/' ? 'text-accent after:w-full' : 'text-secondary dark:text-secondary-dark after:w-0 hover:after:w-full'"
+          class="text-sm font-medium transition-colors duration-200 relative after:absolute after:bottom-[-13px] after:left-0 after:h-[2px] after:bg-accent dark:after:bg-accent-dark after:transition-all after:duration-200 after:content-[''] hover:text-accent"
+          :class="$route.path === '/' ? 'text-accent dark:text-accent-dark after:w-full' : 'text-secondary dark:text-secondary-dark after:w-0 hover:after:w-full'"
         >
           Home
         </router-link>
         <router-link
           to="/about"
-          class="text-sm font-medium transition-colors duration-200 relative after:absolute after:bottom-[-13px] after:left-0 after:h-[2px] after:bg-accent after:transition-all after:duration-200 after:content-[''] hover:text-accent"
-          :class="$route.path === '/about' ? 'text-accent after:w-full' : 'text-secondary dark:text-secondary-dark after:w-0 hover:after:w-full'"
+          class="text-sm font-medium transition-colors duration-200 relative after:absolute after:bottom-[-13px] after:left-0 after:h-[2px] after:bg-accent dark:after:bg-accent-dark after:transition-all after:duration-200 after:content-[''] hover:text-accent"
+          :class="$route.path === '/about' ? 'text-accent dark:text-accent-dark after:w-full' : 'text-secondary dark:text-secondary-dark after:w-0 hover:after:w-full'"
         >
           Über mich
         </router-link>
         <router-link
           to="/services"
-          class="text-sm font-medium transition-colors duration-200 relative after:absolute after:bottom-[-13px] after:left-0 after:h-[2px] after:bg-accent after:transition-all after:duration-200 after:content-[''] hover:text-accent"
-          :class="$route.path === '/services' ? 'text-accent after:w-full' : 'text-secondary dark:text-secondary-dark after:w-0 hover:after:w-full'"
+          class="text-sm font-medium transition-colors duration-200 relative after:absolute after:bottom-[-13px] after:left-0 after:h-[2px] after:bg-accent dark:after:bg-accent-dark after:transition-all after:duration-200 after:content-[''] hover:text-accent"
+          :class="$route.path === '/services' ? 'text-accent dark:text-accent-dark after:w-full' : 'text-secondary dark:text-secondary-dark after:w-0 hover:after:w-full'"
         >
           Angebot
         </router-link>
         <router-link
           to="/contact"
-          class="text-sm font-medium transition-colors duration-200 relative after:absolute after:bottom-[-13px] after:left-0 after:h-[2px] after:bg-accent after:transition-all after:duration-200 after:content-[''] hover:text-accent"
-          :class="$route.path === '/contact' ? 'text-accent after:w-full' : 'text-secondary dark:text-secondary-dark after:w-0 hover:after:w-full'"
+          class="text-sm font-medium transition-colors duration-200 relative after:absolute after:bottom-[-13px] after:left-0 after:h-[2px] after:bg-accent dark:after:bg-accent-dark after:transition-all after:duration-200 after:content-[''] hover:text-accent"
+          :class="$route.path === '/contact' ? 'text-accent dark:text-accent-dark after:w-full' : 'text-secondary dark:text-secondary-dark after:w-0 hover:after:w-full'"
         >
           Kontakt
         </router-link>

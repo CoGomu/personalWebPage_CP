@@ -6,14 +6,13 @@ export default {
     extend: {
       colors: {
         bg: {
-          DEFAULT: '#ebf2fa',
-          // dark: '#1a1a1a',
-          // dark: '#212121',
+          DEFAULT: '#f6e2b5', //baige
+          // DEFAULT: '#ebf2fa', //light blue
           dark: '#3b3b3b',
         },
         surface: {
-          DEFAULT: '#ebf2fa',
-          // dark: '#1a1a1a',
+          DEFAULT: '#f6e2b5', //baige
+          // DEFAULT: '#ebf2fa', // light blue
           dark: '#212121',
         },
         surfaceHover: {
@@ -25,15 +24,26 @@ export default {
           dark: '#ebf2fa',
         },
         primary: {
-          DEFAULT: '#14467b',
-          dark: '#ffffff',
+          DEFAULT: '#7c5c3a', //brown
+          // DEFAULT: '#14467b', //blue
+          dark: '#ffffff', //white
         },
         secondary: {
-          DEFAULT: '#14467b',
-          dark: '#ffffff',
+          DEFAULT: '#7c5c3a', //brown
+          // DEFAULT: '#14467b', //blue
+          dark: '#ffffff', //white
         },
-        accent: '#818cf8',
-        accentHover: '#6366f1',
+        accent: {
+          DEFAULT: '#7c5c3a', //brown
+          // DEFAULT: '#818cf8', //blue
+          dark: '#818cf8', //blue
+        },
+        accentHover: {
+          DEFAULT: '#7c5c3a', //brown
+          // DEFAULT: '#818cf8', //blue
+          dark: '#6366f1', //blue
+
+        },
       },
       fontFamily: {
         montserrat: ['Montserrat', 'sans-serif'],

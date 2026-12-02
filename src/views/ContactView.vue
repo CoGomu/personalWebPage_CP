@@ -37,13 +37,13 @@
           <div class="space-y-3 text-secondary dark:text-secondary-dark">
             <p>
               <span class="font-medium text-primary dark:text-primary-dark">Email:</span>
-              <a href="mailto:christian.peinbauer@gmx.at" class="text-accent hover:text-accent-hover transition-colors duration-200 ml-2">
+              <a href="mailto:christian.peinbauer@gmx.at" class="text-accent dark:text-accent-dark hover:text-accent-hover transition-colors duration-200 ml-2">
                 christian.peinbauer@gmx.at
               </a>
             </p>
             <p>
               <span class="font-medium text-primary dark:text-primary-dark">Phone:</span>
-              <a href="tel:+436643130835" class="text-accent hover:text-accent-hover transition-colors duration-200 ml-2">
+              <a href="tel:+436643130835" class="text-accent dark:text-accent-dark hover:text-accent-hover transition-colors duration-200 ml-2">
                 +43 664 3130835
               </a>
             </p>
