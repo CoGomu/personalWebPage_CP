@@ -18,7 +18,7 @@
           </p>
           <h1 class="text-2xl text-center md:text-2xl font-bold text-primary dark:text-primary-dark mb-4">
             "Führung bedeutet nicht, den Weg zu ebnen, <br>
-            sondern zu antizipieren und zu entscheiden, mit welchem Rhythmus man ihn fährt."
+            sondern vorausschauend zu handeln, auch bei Gegenwind den eigenen Kurs zu halten und das Tempo bewusst zu wählen."
           </h1>
         </div>
         <div class="flex justify-center">

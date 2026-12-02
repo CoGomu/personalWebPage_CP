@@ -55,7 +55,7 @@
           </div>
           <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark">
             <p class="text-accent text-sm font-semibold mb-2">1994 - 2002</p>
-            <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Stationsleitung und stellvertretende Stationsleitung and der operativen Intensivstation Bamherzige Schwestern Linz</h3>
+            <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Stationsleitung und stellvertretende Stationsleitung an der operativen Intensivstation Bamherzige Schwestern Linz</h3>
             <ul class="list-disc list-outside pl-10">
               <li>Fachliche und organisatorische Leitung einer operativen Intensivstation</li>
               <li>Personalführung, Dienstplanung und Qualitätssicherung</li>

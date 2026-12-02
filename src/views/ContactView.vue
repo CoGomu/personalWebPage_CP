@@ -10,11 +10,11 @@
           <div class="flex-1 text-left md:text-left">
             <h1 class="text-4xl md:text-5xl font-bold text-primary dark:text-primary-dark mb-6">Kontakt</h1>
             <p class="text-lg text-secondary dark:text-secondary-dark leading-relaxed">
-              Sie stehen vor einer wichtigen Führungsentscheidung, einer Veränderung oder möchten Ihre
-              Führungskompetenz gezielt weiterentwickeln?
+              Sie stehen vor einer wichtigen Führungsentscheidung, möchten Veränderung aktiv gestalten oder Ihre Führungskompetenz weiterentwickeln?
+              Ganz gleich, welches Anliegen Sie bewegt&nbsp;&ndash; ich nehme mir gerne Zeit für Ihr Thema und Ihre individuellen Herausforderungen.
             </p>
             <p class="pt-5 text-lg text-secondary dark:text-secondary-dark leading-relaxed">
-              Ich freue mich auf ein persönliches Kennenlernen. <br>
+              Ich freue mich darauf, Sie persönlich kennenzulernen und gemeinsam ins Gespräch zu kommen. <br>
             </p>
           </div>
           <!-- Image Placeholder (Right) -->
