@@ -1,7 +1,7 @@
 <template>
   <div class="flex min-h-full flex-col">
     <!-- 1. Hero Section -->
-    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark">
+    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark transition-colors duration-300">
       <div class="max-w-6xl mx-auto px-6 py-20 flex flex-col md:flex-row items-center gap-8">
         <div class="flex-1">
           <div class="text-4xl md:text-5xl font-bold text-primary dark:text-primary-dark mb-6">

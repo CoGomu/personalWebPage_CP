@@ -1,7 +1,17 @@
-import { ref, onMounted, watch } from 'vue'
+import { ref, onMounted } from 'vue'
 
 export function useDarkMode() {
   const isDark = ref(false)
+
+  const updateDarkClass = () => {
+    if (typeof document !== 'undefined') {
+      if (isDark.value) {
+        document.documentElement.classList.add('dark')
+      } else {
+        document.documentElement.classList.remove('dark')
+      }
+    }
+  }
 
   const toggleDarkMode = () => {
     isDark.value = !isDark.value
@@ -15,29 +25,14 @@ export function useDarkMode() {
     localStorage.setItem('darkMode', String(isDark.value))
   }
 
-  const updateDarkClass = () => {
-    if (typeof document !== 'undefined') {
-      if (isDark.value) {
-        document.documentElement.classList.add('dark')
-      } else {
-        document.documentElement.classList.remove('dark')
-      }
-    }
-  }
-
   onMounted(() => {
-    // Default to light mode, check localStorage first
     const savedMode = localStorage.getItem('darkMode')
     if (savedMode !== null) {
       isDark.value = savedMode === 'true'
+    } else {
+      isDark.value = window.matchMedia('(prefers-color-scheme: dark)').matches
     }
-    // Otherwise, default to light mode (isDark = false)
     updateDarkClass()
-  })
-
-  // Watch for localStorage changes
-  watch(isDark, () => {
-    localStorage.setItem('darkMode', String(isDark.value))
   })
 
   // Listen for storage events (cross-tab sync)

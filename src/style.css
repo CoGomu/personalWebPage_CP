@@ -11,15 +11,21 @@
 }
 
 @layer base {
+  *, *::before, *::after {
+    transition-property: color, background-color, border-color, fill, stroke;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 300ms;
+  }
+
   html {
-    @apply bg-bg text-primary transition-colors duration-300 overflow-x-hidden;
+    @apply bg-bg text-primary overflow-x-hidden;
   }
 
   body {
-    @apply bg-bg text-primary transition-colors duration-300 overflow-x-hidden;
+    @apply bg-bg text-primary overflow-x-hidden;
   }
 
-  .dark html,
+  .dark,
   .dark body {
     @apply bg-bg-dark text-primary-dark;
   }

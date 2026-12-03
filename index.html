@@ -5,6 +5,19 @@
     <link rel="icon" href="/tempLogo.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Coaching - Christian Peinbauer</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('darkMode');
+          var isDark = saved !== null ? saved === 'true' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="app"></div>

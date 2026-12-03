@@ -41,7 +41,7 @@
     <section class="flex items-center justify-center bg-surface dark:bg-bg-dark border-b border-border dark:border-border-dark">
       <div class="text-lg max-w-6xl mx-auto px-6 py-20 text-center">
         <div class="grid md:grid-cols-2 gap-8">
-          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-300">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Führungskräfte-Coaching</h3>
             <p class="text-secondary dark:text-secondary-dark">
               Unterstützung bei:
@@ -56,7 +56,7 @@
               <li>Resilienz und gesunder Selbstführung</li>
             </ul>
           </div>
-          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-300">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Leadership & Organisationsentwicklung</h3>
             <p class="text-secondary dark:text-secondary-dark">
               Gemeinsam gestalten wir:

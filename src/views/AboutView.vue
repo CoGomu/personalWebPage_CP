@@ -1,7 +1,7 @@
 <template>
   <div class="flex flex-col min-h-screen">
     <!-- 1. Introduction Section -->
-    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark border-b border-border dark:border-border-dark">
+    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark border-b border-border dark:border-border-dark transition-colors duration-300">
       <div class="max-w-6xl mx-auto px-6 py-20">
         <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
           <!-- Text Content (Left) -->
@@ -30,7 +30,7 @@
     </section>
 
     <!-- 2. Vita -->
-    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark border-b border-border dark:border-border-dark">
+    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark border-b border-border dark:border-border-dark transition-colors duration-300">
       <div class="max-w-4xl mx-auto px-6 py-20">
         <h2 class="text-3xl font-bold text-primary dark:text-primary-dark mb-8 text-center">KURZVITA</h2>
         <div class="space-y-6">
@@ -67,40 +67,40 @@
     </section>
 
     <!-- 3. Qualifications Section -->
-    <section class="flex items-center justify-center bg-bg dark:bg-bg-dark border-b border-border dark:border-border-dark">
+    <section class="flex items-center justify-center bg-bg dark:bg-bg-dark border-b border-border dark:border-border-dark transition-colors duration-300">
       <div class="max-w-4xl mx-auto px-6 py-20">
         <h2 class="text-3xl font-bold text-primary dark:text-primary-dark mb-8 text-center">Qualifikationen</h2>
         <div class="grid md:grid-cols-2 gap-6">
-          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-all duration-300">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Magister Pflegewissenschaft</h3>
             <p class="text-secondary dark:text-secondary-dark">Schwerpunkt Pädagogik</p>
             <p class="text-accent dark:text-accent-dark  text-sm mb-2">UMIT</p>
           </div>
-          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-all duration-300">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Universitätslehrgang für leitendes Pflegepersonal</h3>
             <p class="text-accent dark:text-accent-dark text-sm mb-2">JKU</p>
           </div>
-          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-all duration-300">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Universitätslehrgang für lehrendes Pflegepersonal</h3>
             <p class="text-accent dark:text-accent-dark text-sm mb-2">JKU</p>
           </div>
-          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-all duration-300">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Bereichsleitungsausbildung - Homacon</h3>
             <p class="text-accent dark:text-accent-dark text-sm mb-2">KH Bamherzige Schwestern Linz</p>
           </div>
-          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-all duration-300">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Sonderausbildung für leitendes Pflegepersonal</h3>
             <p class="text-accent dark:text-accent-dark text-sm mb-2">Landesfrauen- und Kinderklinik Linz</p>
           </div>
-          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-all duration-300">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Sonderausbildung für Anästesie und Intensivpflege</h3>
             <p class="text-accent dark:text-accent-dark text-sm mb-2">AKH Linz</p>
           </div>
-          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-all duration-300">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Trainer für gewaltfreie Kommunikation - Marshall B. Rosenberg</h3>
             <p class="text-accent dark:text-accent-dark text-sm mb-2">Christian-Rüther Wien</p>
           </div>
-          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-shadow duration-200">
+          <div class="bg-white dark:bg-surface-dark p-6 rounded-xl shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-dark transition-all duration-300">
             <h3 class="text-xl font-semibold text-primary dark:text-primary-dark mb-2">Lehrwart für Speedskating</h3>
             <p class="text-accent dark:text-accent-dark text-sm mb-2">Bundessportakademie Linz</p>
           </div>
@@ -109,7 +109,7 @@
     </section>
 
     <!-- 4. Publications Section -->
-    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark">
+    <section class="flex items-center justify-center bg-surface dark:bg-bg-dark transition-colors duration-300">
       <div class="max-w-4xl mx-auto py-20">
         <h2 class="text-3xl font-bold text-primary dark:text-primary-dark mb-8 text-center">Publikationen</h2>
         <div class="space-y-6">
