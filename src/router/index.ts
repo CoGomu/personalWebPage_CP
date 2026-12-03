@@ -13,6 +13,8 @@ const router = createRouter({
     { path: '/services', component: ServicesView },
     { path: '/contact', component: ContactView },
     { path: '/impressum', component: ImpressumView },
+    // {path: '/:pathMatch(.*)*', name: 'NotFound',component: () => import('@/views/NotFound.vue')}
+    {path: '/:pathMatch(.*)*', name: 'NotFound',component: HomeView}, //temporary, later "not found page"
   ],
   scrollBehavior(_to, _from, savedPosition) {
     if (savedPosition) {
